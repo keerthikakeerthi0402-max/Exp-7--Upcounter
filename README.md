@@ -92,7 +92,7 @@ module tb7;
         #20 $finish;
     end
 endmodule
-```
+
 
 
 ## Operation / Truth Table
@@ -146,7 +146,7 @@ In DVE:
 ●	Confirm that count resets to 0000 immediately whenever rst = 1, independent of clk.
 
 The waveform should agree with the state transition table.
-
+```
 ## Expected Result
 
 The 4-bit Synchronous Up-Counter was realized using Verilog HDL, with the characteristic behaviour:
@@ -154,7 +154,7 @@ The 4-bit Synchronous Up-Counter was realized using Verilog HDL, with the charac
 count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
-
+```
 ## Output
 
 <img width="1824" height="773" alt="digital electronic exp 7" src="https://github.com/user-attachments/assets/ced2804d-15a9-4ac7-a3b9-450d102c03fa" />
